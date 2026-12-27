@@ -10,6 +10,12 @@ This is the free demo: the first stage, against bots. It's an early test build.
 2. Open `SmallAndFragileDemo.exe`.
 3. The program isn't signed yet, so Windows may warn you about it. Choose **More info**, then **Run anyway**.
 
+**[Download for Mac](https://github.com/maozasa-code/small-and-fragile-demo/releases/latest/download/SmallAndFragile-demo-mac.zip)** — Intel or Apple Silicon, macOS 11 or later, about 1.9 GB.
+
+1. Unzip it.
+2. Open **Small and Fragile Demo**.
+3. The first time, the Mac stops it, because it isn't signed by Apple yet: open **System Settings → Privacy & Security**, and choose **Open Anyway**.
+
 More about the game: https://small-and-fragile.vercel.app
 
 © Only OS. All rights reserved. This repository only hosts the download; the game's code isn't here.
